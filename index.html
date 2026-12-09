@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FCB BARCA — Матч-центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= ФОНОВЕ ВІДЕО НА ВСЮ СТОРІНКУ ================= -->
+  <video class="bg-video" autoplay muted loop playsinline aria-hidden="true" poster="img/video-poster.jpg">
+    <source src="video/barca-bg.mp4" type="video/mp4">
+  </video>
+  <div class="bg-overlay"></div>
+
+  <!-- ================= 1. ШАПКА САЙТУ ================= -->
+  <header class="header">
+    <div class="container header__container">
+      
+      <div class="header__left">
+        <a href="#" class="logo">
+          <img class="logo__img" src="img/barca-logo.png" alt="FCB">
+          <span class="logo__title">FCB BARCA</span>
+        </a>
+      </div>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link--active" href="#match">Матч-центр</a></li>
+          <li class="nav__item"><a class="nav__link" href="#fixtures">Розклад</a></li>
+          <li class="nav__item"><a class="nav__link" href="#standings">Таблиця</a></li>
+          <li class="nav__item"><a class="nav__link" href="#squad">Лазарет</a></li>
+          <li class="nav__item"><a class="nav__link" href="#poll">Опитування</a></li>
+          <li class="nav__item"><a class="nav__link" href="#tariffs-and-booking">Квитки</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__right">
+        <span class="badge">Сезон 2026/27</span>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================= ГОЛОВНИЙ ВМІСТ ================= -->
+  <main class="main">
+    <div class="container">
+
+      <!-- ================= 2. МАТЧ-ЦЕНТР ТА ЕМБЛЕМИ ================= -->
+      <section id="match" class="hero">
+        <h1 class="visually-hidden">Матч-центр: Барселона проти Реал Мадрид</h1>
+
+        <div class="matchup">
+          <article class="team team--home">
+            <div class="team__badge-box">
+              <img class="team__logo" src="img/barca-logo.png" alt="Барселона">
+            </div>
+            <h2 class="team__name">BARCELONA</h2>
+          </article>
+
+          <div class="matchup__center">
+            <div class="matchup__vs">VS</div>
+            <time class="matchup__time" datetime="2026-03-22T21:00">НЕДІЛЯ, 21:00</time>
+          </div>
+
+          <article class="team team--away">
+            <div class="team__badge-box">
+              <img class="team__logo" src="img/real-logo.png" alt="Реал Мадрид">
+            </div>
+            <h2 class="team__name">REAL MADRID</h2>
+          </article>
+        </div>
+
+        <!-- Таймер -->
+        <div class="timer">
+          <div class="timer__card">
+            <span id="days" class="timer__number">03</span>
+            <span class="timer__label">ДНІ</span>
+          </div>
+          <div class="timer__card">
+            <span id="hours" class="timer__number">13</span>
+            <span class="timer__label">ГОД</span>
+          </div>
+          <div class="timer__card">
+            <span id="minutes" class="timer__number">59</span>
+            <span class="timer__label">ХВ</span>
+          </div>
+          <div class="timer__card">
+            <span id="seconds" class="timer__number timer__number--accent">10</span>
+            <span class="timer__label">СЕК</span>
+          </div>
+        </div>
+
+        <button class="btn btn--primary" type="button" onclick="alert('Матч додано у ваш календар!')">Додати в календар</button>
+      </section>
+
+      <!-- ================= 3. РОЗКЛАД ТА ТАБЛИЦЯ ================= -->
+      <div class="grid-row">
+        <section id="fixtures" class="fixtures">
+          <h2 class="section-title">Розклад матчів</h2>
+          <ul class="fixtures__list">
+            <li class="fixture-card">
+              <time class="fixture-card__date" datetime="2026-03-22">22 БЕР</time>
+              <span class="fixture-card__teams">Barcelona vs Real Madrid</span>
+              <span class="fixture-card__time">21:00</span>
+            </li>
+            <li class="fixture-card">
+              <time class="fixture-card__date" datetime="2026-03-29">29 БЕР</time>
+              <span class="fixture-card__teams">Villarreal vs Barcelona</span>
+              <span class="fixture-card__time">17:15</span>
+            </li>
+            <li class="fixture-card">
+              <time class="fixture-card__date" datetime="2026-04-07">07 КВІ</time>
+              <span class="fixture-card__teams">Bayern vs Barcelona (UCL)</span>
+              <span class="fixture-card__time">22:00</span>
+            </li>
+            <li class="fixture-card">
+              <time class="fixture-card__date" datetime="2026-04-12">12 КВІ</time>
+              <span class="fixture-card__teams">Barcelona vs Athletic</span>
+              <span class="fixture-card__time">19:30</span>
+            </li>
+          </ul>
+        </section>
+
+        <section id="standings" class="standings">
+          <h2 class="section-title">Ла Ліга (Топ-5)</h2>
+          <table class="table">
+            <thead class="table__head">
+              <tr class="table__row">
+                <th scope="col" class="table__cell table__cell--th">#</th>
+                <th scope="col" class="table__cell table__cell--th">Клуб</th>
+                <th scope="col" class="table__cell table__cell--th table__cell--center">М</th>
+                <th scope="col" class="table__cell table__cell--th table__cell--center">РМ</th>
+                <th scope="col" class="table__cell table__cell--th table__cell--right">Очки</th>
+              </tr>
+            </thead>
+            <tbody class="table__body">
+              <tr class="table__row table__row--leader">
+                <td class="table__cell">1</td>
+                <td class="table__cell table__cell--club">Barcelona</td>
+                <td class="table__cell table__cell--center">27</td>
+                <td class="table__cell table__cell--center">+48</td>
+                <td class="table__cell table__cell--right table__cell--bold">67</td>
+              </tr>
+              <tr class="table__row">
+                <td class="table__cell">2</td>
+                <td class="table__cell table__cell--club">Real Madrid</td>
+                <td class="table__cell table__cell--center">27</td>
+                <td class="table__cell table__cell--center">+36</td>
+                <td class="table__cell table__cell--right table__cell--bold">64</td>
+              </tr>
+              <tr class="table__row">
+                <td class="table__cell">3</td>
+                <td class="table__cell table__cell--club">Atlético Madrid</td>
+                <td class="table__cell table__cell--center">27</td>
+                <td class="table__cell table__cell--center">+22</td>
+                <td class="table__cell table__cell--right table__cell--bold">56</td>
+              </tr>
+              <tr class="table__row">
+                <td class="table__cell">4</td>
+                <td class="table__cell table__cell--club">Villarreal</td>
+                <td class="table__cell table__cell--center">27</td>
+                <td class="table__cell table__cell--center">+15</td>
+                <td class="table__cell table__cell--right table__cell--bold">49</td>
+              </tr>
+              <tr class="table__row">
+                <td class="table__cell">5</td>
+                <td class="table__cell table__cell--club">Athletic Club</td>
+                <td class="table__cell table__cell--center">27</td>
+                <td class="table__cell table__cell--center">+11</td>
+                <td class="table__cell table__cell--right table__cell--bold">46</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+
+      <!-- ================= 4. ЛАЗАРЕТ ================= -->
+      <section id="squad" class="squad">
+        <h2 class="section-title">Стан команди / Лазарет</h2>
+        <div class="squad__cards">
+          <article class="player-card">
+            <img class="player-card__avatar" src="img/gavi.jpg" alt="Гаві" width="64" height="64" loading="lazy">
+            <div class="player-card__info">
+              <h3 class="player-card__name">Гаві</h3>
+              <p class="player-card__desc">М'язовий дискомфорт</p>
+              <span class="status status--danger">~10 днів</span>
+            </div>
+          </article>
+
+          <article class="player-card">
+            <img class="player-card__avatar" src="img/de-jong.jpg" alt="Френкі де Йонг" width="64" height="64" loading="lazy">
+            <div class="player-card__info">
+              <h3 class="player-card__name">Френкі де Йонг</h3>
+              <p class="player-card__desc">Перебір жовтих карток</p>
+              <span class="status status--danger">Дискваліфікація</span>
+            </div>
+          </article>
+
+          <article class="player-card">
+            <img class="player-card__avatar" src="img/pedri.jpg" alt="Педрі" width="64" height="64" loading="lazy">
+            <div class="player-card__info">
+              <h3 class="player-card__name">Педрі</h3>
+              <p class="player-card__desc">Тренується в загальній групі</p>
+              <span class="status status--success">Готовий до матчу</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= 5. ОПИТУВАННЯ ================= -->
+      <section id="poll" class="poll">
+        <h2 class="section-title section-title--center">Прогноз на матч</h2>
+        <p class="poll__subtitle">Хто візьме три очки в недільному Класіко?</p>
+        <div class="poll__options">
+          <button class="btn btn--option" type="button">Перемога Барси</button>
+          <button class="btn btn--option" type="button">Нічия</button>
+          <button class="btn btn--option" type="button">Перемога Реала</button>
+        </div>
+      </section>
+
+      <!-- ================= 6 & 7. ТАРИФИ, ТАБЛИЦЯ ТА ФОРМА (Лаби 5 та 6) ================= -->
+      <section id="tariffs-and-booking" class="club-section">
+        <div class="container">
+          
+          <h2 class="section-title">Абонементи та квитки на матчі</h2>
+
+          <!-- 6 ЛАБОРАТОРНА: Тарифний блок із трьох пакетів -->
+          <div class="tariffs-grid">
+            
+            <div class="tariff-card">
+              <h3 class="tariff-title">Fan Base</h3>
+              <p class="tariff-price">350 ₴</p>
+              <ul class="tariff-list">
+                <li>Доступ до трансляцій</li>
+                <li>Чат уболівальників</li>
+                <li>Базовий розклад матчу</li>
+              </ul>
+              <a href="#booking-form" class="btn tariff-btn">Обрати</a>
+            </div>
+
+            <div class="tariff-card tariff-card--popular">
+              <span class="tariff-badge">Популярний</span>
+              <h3 class="tariff-title">Culé Premium</h3>
+              <p class="tariff-price">1,200 ₴</p>
+              <ul class="tariff-list">
+                <li>Місце на Північній трибуні</li>
+                <li>Знижка на фан-атрибутику</li>
+                <li>Участь у розіграшах</li>
+              </ul>
+              <a href="#booking-form" class="btn tariff-btn tariff-btn--gold">Обрати</a>
+            </div>
+
+            <div class="tariff-card">
+              <h3 class="tariff-title">Camp Nou VIP</h3>
+              <p class="tariff-price">6,000 ₴</p>
+              <ul class="tariff-list">
+                <li>VIP-ложа та кейтеринг</li>
+                <li>Зустріч з легендами клубу</li>
+                <li>Ексклюзивний мерч</li>
+              </ul>
+              <a href="#booking-form" class="btn tariff-btn">Обрати</a>
+            </div>
+
+          </div>
+
+          <!-- 5 ЛАБОРАТОРНА: Таблиця та Форма у двоколоночному контейнері -->
+          <div class="grid-row booking-row">
+            
+            <div class="table-wrap">
+              <table class="price-table">
+                <caption>Ціни на сектори стадіону, актуальні на цей сезон</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Сектор / Послуга</th>
+                    <th scope="col">Тривалість / Тур</th>
+                    <th scope="col">Ціна</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Північна трибуна</th>
+                    <td>Матч Ліги</td>
+                    <td>1,200 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Головна трибуна </th>
+                    <td>Матч Ліги</td>
+                    <td>2,500 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">VIP-ложа Camp Nou</th>
+                    <td>Преміум тур</td>
+                    <td>6,000 ₴</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <form id="booking-form" class="form" action="https://formspree.io/f/xnpdergp" method="post">
+              <input type="hidden" name="_subject" value="Нова заявка з фан-сайту Барселони!">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px">
+
+              <fieldset class="form__group">
+                <legend class="form__legend">Запис на матч / Бронювання</legend>
+
+                <label class="form__label" for="name">Ім'я</label>
+                <input class="form__field" type="text" id="name" name="name" placeholder="Олександр" required>
+
+                <label class="form__label" for="phone">Телефон</label>
+                <input class="form__field" type="tel" id="phone" name="phone" placeholder="+380971234567" pattern="\+?[0-9]{10,13}" required>
+
+                <label class="form__label" for="sector">Оберіть пакет / сектор</label>
+                <select class="form__field" id="sector" name="sector">
+                  <option value="fan">Fan Base (350 ₴)</option>
+                  <option value="culle">Culé Premium (1,200 ₴)</option>
+                  <option value="lateral">Головна трибуна (2,500 ₴)</option>
+                  <option value="vip">Camp Nou VIP (6,000 ₴)</option>
+                </select>
+
+                <div class="form__checkbox-wrapper">
+                  <input type="checkbox" id="agree" name="agree" required>
+                  <label for="agree" class="form__checkbox-label">Погоджуюсь на обробку персональних даних</label>
+                </div>
+              </fieldset>
+
+              <button class="btn form__submit" type="submit">Записатися / Купити</button>
+            </form>
+
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ================= ПІДВАЛ ================= -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__brand">FCB BARCA • Неофіційний фанатський хаб</p>
+      <p class="footer__contacts">Зв'язок з автором та пропозиції щодо розвитку проєкту: Telegram: @barca_hub_admin · Email: contact@barcahub.com</p>
+      <p class="footer__copy">Некомерційний ресурс для фанатів синьо-гранатових. Усі клубні емблеми та права належать FC Barcelona.</p>
+    </div>
+  </footer>
+
+  <script>
+    const matchDate = new Date();
+    matchDate.setDate(matchDate.getDate() + 3);
+    matchDate.setHours(21, 0, 0, 0);
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = matchDate - now;
+
+      if (diff > 0) {
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        document.getElementById('days').textContent = String(days).padStart(2, '0');
+        document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+        document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+      }
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    const options = document.querySelectorAll('.btn--option');
+    options.forEach(btn => {
+      btn.addEventListener('click', () => {
+        options.forEach(b => {
+          b.style.borderColor = 'var(--border-subtle)';
+          b.style.background = 'var(--bg-inner)';
+        });
+        btn.style.borderColor = 'var(--gold)';
+        btn.style.background = 'rgba(245, 195, 0, 0.12)';
+        alert(`Ваш прогноз зараховано: "${btn.textContent.trim()}"!`);
+      });
+    });
+  </script>
+
+</body>
+</html>

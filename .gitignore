@@ -1,0 +1,8 @@
+# Службові файли Windows та macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Папки налаштувань редакторів
+.vscode/
+.idea/
